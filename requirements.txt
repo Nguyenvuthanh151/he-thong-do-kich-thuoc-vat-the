@@ -1,0 +1,9 @@
+# Thư viện cho hệ thống đo kích thước vật thể
+# OpenCV >= 4.7 đã bao gồm module aruco trong gói chính
+opencv-python>=4.7.0
+
+numpy>=1.24.0
+Pillow>=10.0.0
+
+# Ứng dụng tiền xử lý ảnh (TienXuLy.py)
+streamlit>=1.28.0
