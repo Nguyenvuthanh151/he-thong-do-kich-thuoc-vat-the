@@ -4,7 +4,7 @@
 
 Kèm theo là ứng dụng Streamlit để tiền xử lý ảnh tương tác (blur, ngưỡng, morphology, Canny → mask) và so sánh định lượng giữa các cách tạo mask trước khi đo.
 
-![Ảnh mẫu](test_image2.jpg)
+![Ảnh mẫu](images/test_image2.jpg)
 
 ## Tính năng
 
@@ -27,8 +27,12 @@ he-thong-do-kich-thuoc-vat-the/
 ├── resize.py                # Resize hàng loạt về 720×960, đổi tên img_XX.jpg
 ├── requirements.txt         # Thư viện cần cài
 ├── "ArUco marker 50x50.docx"# Mẫu marker để in
-├── img_70.jpg, img_700.jpg  # Ảnh mẫu có vật chuẩn
-├── test_image*.jpg/png      # Ảnh dùng để thử
+├── images/                  # Toàn bộ ảnh mẫu và ảnh minh họa
+│   ├── img_70.jpg           # Ảnh có vật chuẩn
+│   ├── img_700.jpg          # Ảnh có vật chuẩn
+│   ├── test_image.png
+│   ├── test_image2.jpg      # Ảnh minh họa ở đầu README
+│   └── test_image3.jpg
 └── README.en.md             # Bản README tiếng Anh
 ```
 
@@ -85,7 +89,7 @@ Nếu dùng bản OpenCV cũ hơn, cài `opencv-contrib-python` để có ArUco.
 - Ảnh càng vuông góc với mặt phẳng vật thể và mốc tỷ lệ thì sai số càng nhỏ; vật chuẩn nên nằm cùng độ sâu với vật cần đo.
 - Nếu không tìm thấy thẻ/ArUco, chương trình dùng `ppm = 1.0` nên kết quả chỉ mang tính tương đối.
 - Các script ghi kết quả vào thư mục con của thư mục hiện tại, cần quyền ghi.
-- Ảnh mẫu `img_70.jpg`, `img_700.jpg`, `test_image*` dùng để chạy thử nhanh.
+- Ảnh mẫu nằm trong `images/`. `main.py` chỉ quét ảnh ở thư mục hiện tại, nên muốn đo ảnh mẫu thì copy ảnh ra thư mục gốc rồi chạy `python main.py` (hoặc đổi `input_dir` trong `main()`).
 
 ## Giấy phép
 
